@@ -3,20 +3,21 @@
 
 ## 💀 Exploits
 
-| # | Exploits | CVE | Inclut |
-| --- | --- | --- | --- |
-| 1 | OverlayFS | CVE-2015-1328 | ✅ |
-| 2 | DirtyCow | CVE-2016-5195 | ✅ |
-| 3 | PwnKit | CVE-2021-4034 | ✅ |
-| 4 | DirtyPipe | CVE-2022-0847 | ✅ |
-| 5 | Sudo-Host | CVE-2025-32462 | ✅ |
-| 6 | Pack2TheRoot | CVE-2026-41651 | ✅ |
-| 7 | Copy-Fail | CVE-2026-31431 | ✅ |
-| 8 | Dirty-Frag | CVE-2026-43284 | ✅ |
-| 9 | Fragnesia | CVE-2026-46300 |✅|
-| 10 | ssh-keysign-pwn | CVE-2026-46333 |✅|
-| 11 | PeditCow | CVE-2026-46331 |✅|
-| 12 | DirtyClone | CVE-2026-43503 |✅|
+| Exploits | CVE | Inclut |
+| --- | --- | --- |
+| OverlayFS | CVE-2015-1328 | ✅ |
+| DirtyCow | CVE-2016-5195 | ✅ |
+| PwnKit | CVE-2021-4034 | ✅ |
+| DirtyPipe | CVE-2022-0847 | ✅ |
+| Nft-UAF | CVE-2024-1086 | ✅ |
+| Sudo-Host | CVE-2025-32462 | ✅ |
+| Pack2TheRoot | CVE-2026-41651 | ✅ |
+| Copy-Fail | CVE-2026-31431 | ✅ |
+| Dirty-Frag | CVE-2026-43284 | ✅ |
+| Fragnesia | CVE-2026-46300 |✅|
+| ssh-keysign-pwn | CVE-2026-46333 |✅|
+| PeditCow | CVE-2026-46331 |✅|
+| DirtyClone | CVE-2026-43503 |✅|
 
 ## ⚙️ Outils
 
