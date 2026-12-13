@@ -69,6 +69,7 @@ Usage: ./fullEx.sh COMMAND
    -DirtyCow      DirtyCow - CVE-2016-5195
    -PwnKit64/32   PwnKit64/32 - CVE-2021-4034
    -DirtyPipe     DirtyPipe - CVE-2022-0847
+   -NFT24         NFT-UAF-2024 - CVE-2024-1086
    -Host          Sudo Host - CVE-2025-32462
    -CFail         Copy Fail - CVE-2026-31431
    -PKroot        Pack2TheRoot - CVE-2026-41651
