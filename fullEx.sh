@@ -179,3 +179,8 @@ fi
 if [[ "$*" == "-DirtyClone" ]]; then
   "${PWD}/exploits/DirtyClone/dirtyclone.py"
 fi
+
+# NFT-UAF-2024
+if [[ "$*" == "-nft24" ]]; then
+  ${PWD}/exploits/nft-uaf24/nft-uaf24
+fi
