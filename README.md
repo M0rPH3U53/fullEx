@@ -83,6 +83,7 @@ Usage: ./fullEx.sh COMMAND
                       ⚙️ Commandes
 ─────────────────────────────────────────────────────
 
+   -suid          Cherche les binaires SUID
    -check         Vérifie gcc & python
    -perm          Applique les droits d'execution
    -shell         Type de shell utilisé
@@ -386,7 +387,7 @@ uid=0(root) gid=0(root) groups=0(root)
 Password: 
 root@ubuntu2204:/home/osboxes# 
 ```
-## 💀 NFT-uaf-2024
+## 💀 NFTables-uaf-2024
 
 ```
 osboxes@ubuntu2204:~/fullEx$ ./fullEx.sh -NFT24
