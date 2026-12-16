@@ -39,7 +39,7 @@ if [[ "$*" == "-help" ]]; then
      echo "   -DirtyCow      DirtyCow - CVE-2016-5195"
      echo "   -PwnKit64/32   PwnKit64/32 - CVE-2021-4034"
      echo "   -DirtyPipe     DirtyPipe - CVE-2022-0847"
-     echo "   -NFT24         NFT-UAF-2024 - CVE-2024-1086"
+     echo "   -NFT24         nftables-2024 - CVE-2024-1086"
      echo "   -Host          Sudo Host - CVE-2025-32462"
      echo "   -CFail         Copy Fail - CVE-2026-31431"
      echo "   -PKroot        Pack2TheRoot - CVE-2026-41651"
@@ -53,6 +53,7 @@ if [[ "$*" == "-help" ]]; then
      echo "                   ⚙️ Commandes                   "
      echo "─────────────────────────────────────────────────"
      echo " "
+     echo "   -suid          Cherche les binaires SUID"
      echo "   -check         Verifie gcc & python"
      echo "   -perm          Applique les droits d'execution"
      echo "   -shell         Type de shell utilisé"
@@ -90,6 +91,11 @@ if [[ "$*" == "-shell" ]]; then
    echo "[+] Shell: $SHELL"
 fi
 
+# Affiche les binaires avec SUID
+if [[ "$*" == "-suid" ]]; then
+	 echo "[+] SUID"
+     find / -perm -4000 -type f -exec ls -al {} \; 2>/dev/null
+fi
 ################################################## Outils ##################################################
 
 # LinPeas
