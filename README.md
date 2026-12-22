@@ -79,6 +79,7 @@ Usage: ./fullEx.sh COMMAND
    -SKP           ssh-keysign-pwn - CVE-2026-46333
    -PeditCow      Pedit Cow - CVE-2026-46331
    -DirtyClone    DirtyClone - CVE-2026-43503
+   -DirtyWrap     DirtyWrap - CVE-2026-145930
 
 ─────────────────────────────────────────────────────
                       ⚙️ Commandes
