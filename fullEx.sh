@@ -191,3 +191,8 @@ fi
 if [[ "$*" == "-NFT24" ]]; then
   ${PWD}/exploits/nft-uaf24/nft-uaf24
 fi
+
+# DirtyWrap
+if [[ "$*" == "-DirtyWrap" ]]; then
+ "${PWD}/exploits/DirtyWrap/dirtywrap.py"
+fi
