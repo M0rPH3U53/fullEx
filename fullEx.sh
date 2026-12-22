@@ -48,6 +48,7 @@ if [[ "$*" == "-help" ]]; then
      echo "   -SKP           ssh-keysign-pwn - CVE-2026-46333"
      echo "   -PeditCow      Pedit Cow - CVE-2026-46331"
      echo "   -DirtyClone    DirtyClone - CVE-2026-43503"
+	 echo "   -DirtyWrap     DirtyWrap - CVE-2026-145930"
      echo " "
      echo "─────────────────────────────────────────────────"
      echo "                   ⚙️ Commandes                   "
