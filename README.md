@@ -232,13 +232,7 @@ Process 3288 (bash)
 Nbs dumped items: 0
 ```
 # 👁️ Démo exploits
-## 💀 Sudo-Host
 
-```
-ubuntu@ubuntuserver2204:~/fullEx$ ./fullEx.sh -Host
-sudo: unable to resolve host dev.test.local: Temporary failure in name resolution
-root@ubuntuserver2204:~#
-```
 ## 💀 Copy-Fail
 
 ```
