@@ -197,3 +197,8 @@ fi
 if [[ "$*" == "-DirtyWrap" ]]; then
  "${PWD}/exploits/DirtyWrap/dirtywrap.py"
 fi
+
+# GlibShit
+if [[ "$*" == "-GlibShit" ]]; then
+ "${PWD}/exploits/GlibShit/glibshit.py"
+fi
