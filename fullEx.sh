@@ -49,6 +49,7 @@ if [[ "$*" == "-help" ]]; then
      echo "   -PeditCow      Pedit Cow - CVE-2026-46331"
      echo "   -DirtyClone    DirtyClone - CVE-2026-43503"
 	 echo "   -DirtyWrap     DirtyWrap - CVE-2026-145930"
+	 echo "   -GlibShit      GlibShit - CVE-2026-136270"
      echo " "
      echo "─────────────────────────────────────────────────"
      echo "                   ⚙️ Commandes                   "
