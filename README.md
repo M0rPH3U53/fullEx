@@ -18,7 +18,7 @@
 | PeditCow | CVE-2026-46331 |✅|
 | DirtyClone | CVE-2026-43503 |✅|
 | DirtyWrap | CVE-2026-145930 |✅|
-| GlibShit | CVE-2026-136270 |✅|
+| GlibChit | CVE-2026-136270 |✅|
 
 ## ⚙️ Outils
 
@@ -80,7 +80,7 @@ Usage: ./fullEx.sh COMMAND
    -PeditCow      Pedit Cow - CVE-2026-46331
    -DirtyClone    DirtyClone - CVE-2026-43503
    -DirtyWrap     DirtyWrap - CVE-2026-145930
-   -GlibShit      GlibShit - CVE-2026-136270
+   -GlibChit      GlibShit - CVE-2026-136270
 
 ─────────────────────────────────────────────────────
                       ⚙️ Commandes
@@ -391,7 +391,7 @@ user@debian:~/fullEx$ ./fullEx.sh -DirtyWrap
 # id
 uid=0(root) gid=1000(user) groups=1000(hidden),100(users)
 ```
-## 💀 GlibShit
+## 💀 GlibChit
 
 ```
 user@debian:~/fullEx$ ./fullEx.sh -GlibShit
