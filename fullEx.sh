@@ -201,5 +201,5 @@ fi
 
 # GlibShit
 if [[ "$*" == "-GlibShit" ]]; then
- "${PWD}/exploits/GlibShit/glibshit.py"
+ "${PWD}/exploits/GlibShit/glibshit.py --shell --exploit"
 fi
