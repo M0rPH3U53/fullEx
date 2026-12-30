@@ -18,6 +18,7 @@
 | PeditCow | CVE-2026-46331 |✅|
 | DirtyClone | CVE-2026-43503 |✅|
 | DirtyWrap | CVE-2026-145930 |✅|
+| GlibShit | CVE-2026-136270 |✅|
 
 ## ⚙️ Outils
 
